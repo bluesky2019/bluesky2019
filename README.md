@@ -12,7 +12,13 @@ pie showData
 
 ### 🗄️ Bancos de dados
 
-Cassandra · PostgreSQL
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"pie1":"#6C5CE7","pie2":"#00B894"}}}%%
+pie showData
+    title Bancos de dados utilizados
+    "Cassandra" : 1
+    "PostgreSQL" : 1
+```
 
 ### ⚙️ Outras tecnologias
 
